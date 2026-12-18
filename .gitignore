@@ -1,0 +1,14 @@
+# SQLite databases are rebuilt by the scripts, see "How to run it" in the README
+*.db
+*.sqlite
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Tableau workbooks and local files
+*.twbx
+*.twb
+.DS_Store
+Thumbs.db
